@@ -1,6 +1,6 @@
 cask "makeshot" do
-  version "0.3.0"
-  sha256 "56755c07d8961f6f67ac51cf4fb0f9574929a03c416886ea968668dc4d61bdbc"
+  version "0.3.1"
+  sha256 "91fe958854784305cd39a59ea17aa94eeab3ffb43a92f4ca40988456329be573"
 
   url "https://github.com/msmenzyk/makeshot/releases/download/v#{version}/MakeShot.dmg"
   name "MakeShot"
